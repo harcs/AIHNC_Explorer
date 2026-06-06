@@ -39,7 +39,7 @@ http://localhost:5173/
 
 ## 3. UI walkthrough
 
-The result page is organized around the CIKM demo story:
+The result page is organized around the demo:
 
 1. **Evidence review summary**: referral risk, decision, review priority, evidence reliability.
 2. **Evidence-frame player + timeline**: selected frames only, so the recording is stable.
