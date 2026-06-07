@@ -1,6 +1,11 @@
 # AIHNC-Explorer Demo Package
 
-**AIHNC-Explorer** is a React/Vite + FastAPI demonstration system for **interactive evidence review in laryngoscopy video triage**. The public demo is designed for a CIKM demo paper and video: it shows selected evidence frames, ROI/full-frame comparison, referral risk, review priority, evidence reliability, and a concise evidence-linked explanation for clinician review.
+**AIHNC-Explorer** is a React/Vite + FastAPI demonstration system for **interactive evidence review in laryngoscopy video triage**. 
+It links referral-risk outputs to selected evidence frames, glottis-localized ROI views, full-frame/ROI comparison, review cues, and concise verification guidance. 
+
+## System flow ![AIHNC-Explorer system flow](figures/system_flow.png) 
+
+## Interface overview ![AIHNC-Explorer interface](figures/interface.png)
 
 ## 1. Backend setup
 
@@ -50,8 +55,12 @@ The result page is organized around the demo:
    - What clinician should verify
    - Limitations
 5. **Detailed frame-level grounding**: collapsed by default as an expandable section.
-6. **Optional evidence query panel**: collapsed by default, used only if time permits.
 
 ## 4. Responsible-use note
 
 AIHNC-Explorer supports triage evidence review. It is not an autonomous diagnosis system. Source video review, patient history, and clinician judgment remain required before any clinical action.
+
+
+
+
+
